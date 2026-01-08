@@ -5,7 +5,7 @@ Tenho 20 anos e sou acadêmico de **Engenharia de Software** na UTFPR. Atuo como
 ### 🚀 Sobre Mim
 - 🎓 Cursando Bacharelado em Engenharia de Software (UTFPR - 2023-2027).
 - 💡 Experiência com metodologias ágeis (**Scrum**) em todos os projetos que participei.
-- 🛠️ Atualmente aprofundando conhecimentos em **Java/Spring Boot** e **AWS** na Compass UOL.
+- 🛠️ Aprofundei conhecimentos em **Java/Spring Boot** e **AWS** na Compass UOL.
 - 🌍 Idiomas: Inglês Avançado e Alemão.
 
 ---
